@@ -145,17 +145,17 @@ print("--- IMPORTANCIA DE CARACTERÍSTICAS (RANDOM FOREST) ---")
 print(feature_importance_df)
 
 # Gráfica para el repositorio
-plt.figure(figsize=(10, 6))
-sns.barplot(
-    x="Importance", y="Feature", data=feature_importance_df, palette="viridis"
-)
-plt.title(
-    "Importancia de Características - Predicción de Distorsión en Perovskitas"
-)
-plt.xlabel("Importancia Relativa (Gini Importance)")
-plt.ylabel("Características Físicas")
-plt.tight_layout()
-plt.show()
+# plt.figure(figsize=(10, 6))
+# sns.barplot(
+#     x="Importance", y="Feature", data=feature_importance_df, palette="viridis"
+# )
+# plt.title(
+#     "Importancia de Características - Predicción de Distorsión en Perovskitas"
+# )
+# plt.xlabel("Importancia Relativa (Gini Importance)")
+# plt.ylabel("Características Físicas")
+# plt.tight_layout()
+# plt.show()
 
 
 
